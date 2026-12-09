@@ -14,18 +14,57 @@
         <link rel="stylesheet" href="css/leaflet.photon.css">
         <link rel="stylesheet" href="./custom_code/custom.css">
         <style>
-        html, body, #map {
-            width: 100%;
-            height: 100%;
-            padding: 0;
-            margin: 0;
-        }
-        </style>
-        <title></title>
-    </head>
-    <body>
-        <div id="map">
-        </div>
+    html, body {
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        margin: 0;
+        overflow: hidden;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #header-unand {
+        background: #14532d;
+        color: white;
+        padding: 14px 20px;
+        font-family: Arial, sans-serif;
+        flex-shrink: 0;
+        box-sizing: border-box;
+    }
+
+    #header-unand h1 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+    #header-unand p {
+        margin: 5px 0 0;
+        font-size: 12px;
+        color: #dcfce7;
+    }
+
+    #map {
+        width: 100%;
+        flex: 1;
+        min-height: 0;
+    }
+</style>
+
+<title>Transportasi Kampus Universitas Andalas</title>
+</head>
+<body>
+
+    <header id="header-unand">
+        <h1>Transportasi Kampus UNAND</h1>
+        <p>Peta Interaktif Usulan Sistem Transportasi Universitas Andalas</p>
+    </header>
+
+    <div id="map">
+    </div>
         <script src="js/qgis2web_expressions.js"></script>
         <script src="js/leaflet.js"></script>
         <script src="js/L.Control.Layers.Tree.min.js"></script>
