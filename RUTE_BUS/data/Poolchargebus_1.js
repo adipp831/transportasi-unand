@@ -1,0 +1,1 @@
+var json_Poolchargebus_1 = {"type":"FeatureCollection","name":"Poolchargebus_1","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","pool":"Pool bus"},"geometry":{"type":"Point","coordinates":[100.462964769869131,-0.916643796405722]}}]}
